@@ -1,0 +1,58 @@
+{
+  "categories": [
+    {
+      "id": "memories",
+      "title": "Memories",
+      "items": [
+        "The first time we bunked class and just walked.",
+        "That rainy evening on the terrace, chai in hand.",
+        "New Year's Eve when the countdown didn't matter — we did."
+      ]
+    },
+    {
+      "id": "letters",
+      "title": "Letters",
+      "items": [
+        "Read the Open When… letters slowly. One per night, if you can.",
+        "There's always a new one waiting when you need it."
+      ]
+    },
+    {
+      "id": "songs",
+      "title": "Favorite Songs",
+      "items": [
+        "The one we screamed on that road trip.",
+        "The slow one for airport goodbyes.",
+        "Your winter-morning song."
+      ]
+    },
+    {
+      "id": "quotes",
+      "title": "Quotes",
+      "items": [
+        "\"You are allowed to be both a masterpiece and a work in progress.\"",
+        "\"Home is not a place. It's a feeling you carry.\"",
+        "\"Do it scared.\""
+      ]
+    },
+    {
+      "id": "jokes",
+      "title": "Inside Jokes",
+      "items": [
+        "The pigeon incident.",
+        "\"It's not that deep.\" (It always was.)",
+        "The wrong-name barista saga."
+      ]
+    },
+    {
+      "id": "bucket",
+      "title": "Bucket List",
+      "items": [
+        "Great Ocean Road at sunrise.",
+        "A show at the Sidney Myer Music Bowl.",
+        "Send me a postcard from Tasmania.",
+        "Learn to make your own perfect flat white."
+      ]
+    }
+  ]
+}

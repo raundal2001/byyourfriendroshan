@@ -1,0 +1,11 @@
+{
+  "quote": "Not just places you'll visit... but moments you'll one day smile while remembering.",
+  "tiles": [
+    { "title": "Melbourne Skyline", "note": "One day you'll walk here after class, thinking about how everything once felt unfamiliar." },
+    { "title": "A Tram Ride", "note": "You'll probably miss your stop once while admiring the city. That's okay — everyone does." },
+    { "title": "Your New Favorite Café", "note": "You'll eventually find a tiny café where assignments somehow become easier." },
+    { "title": "Royal Botanic Gardens", "note": "Whenever life feels overwhelming, come here. Sit quietly. Breathe. Everything will be okay." },
+    { "title": "Monash, Clayton", "note": "The place where strangers become classmates, classmates become friends, and memories begin." },
+    { "title": "When Melbourne Feels Like Home", "note": "One day you'll suddenly realize — Melbourne doesn't feel new anymore. It feels like home." }
+  ]
+}

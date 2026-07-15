@@ -1,0 +1,44 @@
+[
+  {
+    "id": "homesick",
+    "title": "Open when you're homesick",
+    "prompt": "For the nights the city feels too big.",
+    "body": "Ovee — close your eyes for a moment. Feel the warmth of the kitchen, the sound of the fan, the voices from the next room. All of that is still here. Home isn't a place you left behind. It's the people who love you carrying a small light for you, every single day, no matter where you are. You are not far. You are just a little ahead of us. We're right here, standing exactly where you left us, and we'll still be here when you come back. Take a deep breath. Now go make yourself the tea. You know how we like it."
+  },
+  {
+    "id": "stressed",
+    "title": "Open when you're stressed",
+    "prompt": "For the nights the world feels too heavy.",
+    "body": "Put the laptop down. Step away from the desk. Drink a glass of water — a full one, not the sad half you're eyeing right now. You have handled harder things than this and forgotten you did. Remember exams you thought would break you? You made jokes about them a week later. This will be a story you tell too. One thing at a time. One breath at a time. You are allowed to be tired. You are still, always, doing beautifully."
+  },
+  {
+    "id": "miss-home",
+    "title": "Open when you miss home",
+    "prompt": "For the mornings that ache.",
+    "body": "Missing home means you loved it well. That's a gift, not a wound. Cook something familiar. Play the songs Mum hummed in the kitchen. Call whoever you're thinking about right now — yes, right now, they're waiting even if they don't know it. Distance is the price we pay for growing. But love, Ovee, love doesn't need a passport. It has always known where to find you."
+  },
+  {
+    "id": "birthday",
+    "title": "Open on your birthday",
+    "prompt": "For the day you were born to shine.",
+    "body": "Happy birthday, Ovee. Wherever you're reading this — a Melbourne cafe, your apartment, a park bench — know that a whole world of people back home paused today just to smile about you. You are one year braver, one year wiser, one year more yourself. May this year hand you soft mornings, honest friends, and the kind of joy that catches you off guard. Blow out the candle. Make the wish. It's already coming."
+  },
+  {
+    "id": "achievement",
+    "title": "Open after your first achievement",
+    "prompt": "For the first time it clicks.",
+    "body": "See? I told you. Whatever it was — a grade, a project, a compliment from a professor, a moment where you finally felt like you belonged — that was not luck. That was you. That was every early morning, every self-doubt you pushed through, every risk you took by getting on that plane. Save this feeling. Bottle it. You will need to remember on harder days that this is who you actually are."
+  },
+  {
+    "id": "graduation",
+    "title": "Open after graduation",
+    "prompt": "For the day you throw the cap.",
+    "body": "You did it. Not the version of you that hoped — the version of you that showed up, every day, sometimes crying, sometimes doubting, always trying. Look at your hands. They held every late assignment, wiped every homesick tear, opened every new door. Look at your name on that degree. Say it out loud. That name belongs to a woman who left home to build a life, and did. We have never been prouder of anyone."
+  },
+  {
+    "id": "motivation",
+    "title": "Open when you need motivation",
+    "prompt": "For the days the fire feels far away.",
+    "body": "Ovee, listen. Somewhere inside you is the exact same girl who told me she was going to study abroad one day, back when it sounded impossible. She was right about herself. She's right about this too. You don't have to feel motivated to keep going. You just have to take the next small step. Then another. Momentum is kind — it always shows up once you start. Start."
+  }
+]

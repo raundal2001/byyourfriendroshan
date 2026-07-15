@@ -1,0 +1,22 @@
+[
+  { "id": "Life", "rotate": -4, "image": "/photos/photo-01.jpeg" },
+  { "id": "moves", "rotate": 3, "image": "/photos/photo-02.jpeg" },
+  { "id": "forward", "rotate": -2, "image": "/photos/photo-03.jpeg" },
+  { "id": "but", "rotate": 5, "image": "/photos/photo-04.jpeg" },
+  { "id": "memories", "rotate": -3, "image": "/photos/photo-05.jpeg" },
+  { "id": "have", "rotate": 2, "image": "/photos/photo-06.jpeg" },
+  { "id": "a", "rotate": -5, "image": "/photos/photo-07.jpeg" },
+  { "id": "beautiful", "rotate": 4, "image": "/photos/photo-08.jpeg" },
+  { "id": "way", "rotate": -1, "image": "/photos/photo-09.jpeg" },
+  { "id": "of", "rotate": 3, "image": "/photos/photo-10.jpeg" },
+  { "id": "bringing", "rotate": -4, "image": "/photos/photo-11.jpeg" },
+  { "id": "our", "rotate": 2, "image": "/photos/photo-12.jpeg" },
+  { "id": "happiest", "rotate": -3, "image": "/photos/photo-13.jpeg" },
+  { "id": "moments", "rotate": 5, "image": "/photos/photo-14.jpeg" },
+  { "id": "back", "rotate": -2, "image": "/photos/photo-15.jpeg" },
+  { "id": "exactly", "rotate": 4, "image": "/photos/photo-16.jpeg" },
+  { "id": "when", "rotate": -5, "image": "/photos/photo-17.jpeg" },
+  { "id": "we", "rotate": 1, "image": "/photos/photo-18.jpeg" },
+  { "id": "need", "rotate": -3, "image": "/photos/photo-19.jpeg" },
+  { "id": "them", "rotate": 3, "image": "/photos/photo-20.jpeg" }
+]
